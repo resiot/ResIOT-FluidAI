@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+runs/
+dataset/
+*.cache
+*.npy
+*.zip
+*.rar
+yolov8*.pt
+.DS_Store
+Thumbs.db
